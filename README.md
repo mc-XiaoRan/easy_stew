@@ -7,7 +7,7 @@
 Any two mushrooms can craft mushroom stew and suspicious stew, and both stews now stack up to 64.
 任意两个蘑菇即可合成蘑菇煲和谜之炖菜，两者堆叠上限提升至 64。
 
-[Modrinth](https://modrinth.com/datapack/easy_stew) · [Issues](https://github.com/mc-XiaoRan/easy_stew/issues)
+[Modrinth](https://modrinth.com/datapack/easy_stew) · [议题](https://github.com/mc-XiaoRan/easy_stew/issues)
 
 ---
 
@@ -74,11 +74,11 @@ The pack only overrides vanilla recipe files and the `#minecraft:mushrooms` item
 
 ## Installation / 安装
 
-1. Check your game version, then download the matching `.zip` from [Releases](https://github.com/mc-XiaoRan/easy_stew/releases).
+1. Check your game version, then download the matching `.zip` from [发布](https://github.com/mc-XiaoRan/easy_stew/releases).
 2. Drop it into `<world>/datapacks/` (singleplayer) or `<server>/world/datapacks/`.
 3. Run `/reload` (or restart the server), then check `/datapack list`.
 
-1. 先确认自己的游戏版本，再从 [Releases](https://github.com/mc-XiaoRan/easy_stew/releases) 下载对应的 `.zip`。
+1. 先确认自己的游戏版本，再从 [发布](https://github.com/mc-XiaoRan/easy_stew/releases) 下载对应的 `.zip`。
 2. 放进 `<存档目录>/datapacks/`（单人）或 `<服务器>/world/datapacks/`。
 3. 执行 `/reload`（或重启服务器），再用 `/datapack list` 确认已启用。
 
@@ -104,3 +104,8 @@ data/minecraft/tags/item/       # #minecraft:mushrooms tag (red + brown)
 
 MIT — see [LICENSE](LICENSE).
 MIT 许可证——见 [LICENSE](LICENSE)。
+
+
+## Links / CurseForge
+
+- CurseForge: https://www.curseforge.com/minecraft/data-packs/easy-stew
