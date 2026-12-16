@@ -1,6 +1,6 @@
 # Easy Stew
 
-![Minecraft Java Edition 1.21.4 – 1.21.11](https://img.shields.io/badge/Minecraft%20Java-1.21.2%20%E2%80%93%2026.2-green)
+![Minecraft Java Edition 1.21.2 – 26.4](https://img.shields.io/badge/Minecraft%20Java-1.21.2%20%E2%80%93%2026.4-green)
 ![Environment](https://img.shields.io/badge/environment-datapack-orange)
 ![License MIT](https://img.shields.io/badge/license-MIT-blue)
 
@@ -54,13 +54,13 @@ Suspicious stew keeps the vanilla effects, one flower per effect.
 
 ## Compatibility / 兼容性
 
-Supported versions / 支持版本：**Minecraft Java Edition 1.21.2 – 26.2**
+Supported versions / 支持版本：**Minecraft Java Edition 1.21.2 – 26.4**
 
 | Minecraft Java Edition | File / 文件 | `pack.mcmeta` | Recipes / 配方 |
 | --- | --- | --- | --- |
 | 1.21.2 – 1.21.3 | `1.21.2-1.21.3-easy_stew.zip` | `pack_format 57` + `supported_formats 57` | 15 |
 | 1.21.4 – 1.21.11 | `1.21.4-1.21.11-easy_stew.zip` | `pack_format 61` + `supported_formats 61–94` | 17 |
-| 26.1 – 26.2 | `26.1-26.2-easy_stew-1.1.zip` | `min_format 101` + `max_format [107,1]` | 18 |
+| 26.1 – 26.4 | `26.1-26.4-easy_stew.zip` | `min_format [101,1]` + `max_format [129,0]` | 18 |
 
 | Item / 项目 | Value / 内容 |
 | --- | --- |
@@ -96,7 +96,7 @@ The pack only overrides vanilla recipe files and the `#minecraft:mushrooms` item
 ```
 pack.mcmeta                     # pack metadata / 数据包元数据
 pack.png                        # pack icon / 图标
-data/minecraft/recipe/          # 17 recipes (1 stew + 16 suspicious stew)
+data/minecraft/recipe/          # 18 recipes (1 stew + 17 suspicious stew)
 data/minecraft/tags/item/       # #minecraft:mushrooms tag (red + brown)
 ```
 
