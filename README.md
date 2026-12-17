@@ -1,18 +1,12 @@
 # Easy Stew
-
-![Minecraft Java Edition 1.21.2 – 26.4](https://img.shields.io/badge/Minecraft%20Java-1.21.2%20%E2%80%93%2026.4-green)
+![Minecraft Java Edition 1.21.2 – 26.2](https://img.shields.io/badge/Minecraft%20Java-1.21.2%20%E2%80%93%2026.2-green)
 ![Environment](https://img.shields.io/badge/environment-datapack-orange)
 ![License MIT](https://img.shields.io/badge/license-MIT-blue)
-
 Any two mushrooms can craft mushroom stew and suspicious stew, and both stews now stack up to 64.
 任意两个蘑菇即可合成蘑菇煲和谜之炖菜，两者堆叠上限提升至 64。
-
 [Modrinth](https://modrinth.com/datapack/easy_stew) · [议题](https://github.com/mc-XiaoRan/easy_stew/issues)
-
 ---
-
 ## What it changes / 功能说明
-
 | Recipe / 配方 | Vanilla / 原版 | Easy Stew / 本数据包 |
 | --- | --- | --- |
 | Mushroom stew / 蘑菇煲 | 1 red + 1 brown mushroom + bowl | **any 2 mushrooms** + bowl |
@@ -21,15 +15,11 @@ Any two mushrooms can craft mushroom stew and suspicious stew, and both stews no
 | 谜之炖菜 | 棕蘑菇、红蘑菇各 1 个 + 碗 + 花 | **任意 2 个蘑菇** + 碗 + 花 |
 | Stack size / 堆叠上限 | 1 | **64** |
 | 堆叠上限 | 1 | **64** |
-
 `Any two mushrooms` means the pack reads the `#minecraft:mushrooms` item tag, so any two items in that tag work — red + red, brown + brown, or one of each.
 「任意 2 个蘑菇」指数据包读取 `#minecraft:mushrooms` 物品标签，标签内任意 2 个都能用——红+红、棕+棕，或各 1 个都可以。
-
 ### Flower effects / 花的效果
-
 Suspicious stew keeps the vanilla effects, one flower per effect.
 谜之炖菜保持原版效果，一朵花对应一种效果。
-
 | Flower / 花 | Effect / 效果 |
 | --- | --- |
 | Allium / 绒球葱 | Fire Resistance 3s / 抗火 3 秒 |
@@ -49,63 +39,43 @@ Suspicious stew keeps the vanilla effects, one flower per effect.
 | Torchflower / 火把花 | Night Vision 5s / 夜视 5 秒 |
 | White Tulip / 白色郁金香 | Weakness 7s / 虚弱 7 秒 |
 | Wither Rose / 凋灵玫瑰 | Wither 7s / 凋零 7 秒 |
-
 ---
-
 ## Compatibility / 兼容性
-
-Supported versions / 支持版本：**Minecraft Java Edition 1.21.2 – 26.4**
-
+Supported versions / 支持版本：**Minecraft Java Edition 1.21.2 – 26.2**
 | Minecraft Java Edition | File / 文件 | `pack.mcmeta` | Recipes / 配方 |
 | --- | --- | --- | --- |
 | 1.21.2 – 1.21.3 | `1.21.2-1.21.3-easy_stew.zip` | `pack_format 57` + `supported_formats 57` | 15 |
 | 1.21.4 – 1.21.11 | `1.21.4-1.21.11-easy_stew.zip` | `pack_format 61` + `supported_formats 61–94` | 17 |
-| 26.1 – 26.4 | `26.1-26.4-easy_stew.zip` | `min_format [101,1]` + `max_format [129,0]` | 18 |
-
+| 26.1 – 26.2 | `26.1-26.2-easy_stew.zip` | `min_format [101,1]` + `max_format [107,1]` | 18 |
 | Item / 项目 | Value / 内容 |
 | --- | --- |
 | Loader / 加载器 | None (datapack) / 无（数据包） |
 | Works in / 可用于 | Singleplayer, LAN, dedicated servers, Realms / 单人、局域网、服务器、Realms |
-
 The pack only overrides vanilla recipe files and the `#minecraft:mushrooms` item tag, nothing else.
 数据包只覆盖原版配方文件和 `#minecraft:mushrooms` 物品标签，不改动其他内容。
-
 ---
-
 ## Installation / 安装
-
 1. Check your game version, then download the matching `.zip` from [发布](https://github.com/mc-XiaoRan/easy_stew/releases).
 2. Drop it into `<world>/datapacks/` (singleplayer) or `<server>/world/datapacks/`.
 3. Run `/reload` (or restart the server), then check `/datapack list`.
-
 1. 先确认自己的游戏版本，再从 [发布](https://github.com/mc-XiaoRan/easy_stew/releases) 下载对应的 `.zip`。
 2. 放进 `<存档目录>/datapacks/`（单人）或 `<服务器>/world/datapacks/`。
 3. 执行 `/reload`（或重启服务器），再用 `/datapack list` 确认已启用。
-
 ---
-
 ## Notes / 注意
-
 - Stew crafted before v1.1 keeps its old stack limit (1) and will not merge with the new stacks.
 - 1.1 之前合成的炖菜仍是原堆叠上限（1），不会与新堆叠合并。
 - Because the pack overrides `/data/minecraft/recipe/`, it will conflict with other packs that edit the same recipes.
 - 由于覆盖了 `/data/minecraft/recipe/`，会与其他修改同名配方的数据包冲突。
-
 ## Repository layout / 仓库结构
-
 ```
 pack.mcmeta                     # pack metadata / 数据包元数据
 pack.png                        # pack icon / 图标
 data/minecraft/recipe/          # 18 recipes (1 stew + 17 suspicious stew)
 data/minecraft/tags/item/       # #minecraft:mushrooms tag (red + brown)
 ```
-
 ## License / 许可
-
 MIT — see [LICENSE](LICENSE).
 MIT 许可证——见 [LICENSE](LICENSE)。
-
-
 ## Links / CurseForge
-
 - CurseForge: https://www.curseforge.com/minecraft/data-packs/easy-stew
